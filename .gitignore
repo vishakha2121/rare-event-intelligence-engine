@@ -53060,7 +53060,4 @@ Instead of looking at the "average" data, we look at the extreme tail.
 ### ⚖️ Pillar 2: Imbalance Handling
 To allow the model to actually learn the minority class, we use a multi-pronged approach:
 - **Synthetic Data Generation:** **SMOTE** (Synthetic Minority Over-sampling Technique) and **ADASYN** to create artificial rare events that follow the statistical manifold of the real ones.
-- **Cost-Sensitive Learning:** Applying heavy class weights to the loss function so misclassifying a rare event penalizes the model 100x more.
-- **Anomaly Detection:** Unsupervised methods like **Isolation Forest** and **One-Class SVM** to detect outliers without needing labels.
-- **Stratified K-Fold CV:** Ensuring every cross-validation fold has the exact same percentage of rare events, preventing data leakage.
-
+- **Cost-Sensitive
