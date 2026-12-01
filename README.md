@@ -144,3 +144,43 @@ Numbers are hard to explain to stakeholders. The REIE backend integrates the **G
 +-------------------------------------------------------------+
 
 
+rare-event-intelligence-engine/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py                 # FastAPI entry point
+│   │   ├── config.py               # Environment variables
+│   │   ├── database.py             # SQLite connection
+│   │   ├── models/                 # SQLAlchemy DB tables
+│   │   ├── schemas/                # Pydantic validation schemas
+│   │   ├── api/                    # API Route Handlers
+│   │   ├── services/               # Business logic
+│   │   ├── ml/                     # ⭐ CORE ML ENGINE
+│   │   │   ├── extreme_value/      # EVT models
+│   │   │   ├── imbalance/          # SMOTE, Anomaly Detection
+│   │   │   ├── uncertainty/        # Bootstrap, Conformal
+│   │   │   ├── models/             # RF, XGBoost, Ensembles
+│   │   │   ├── training/           # Trainers & Evaluators
+│   │   │   └── pipeline/           # End-to-End pipelines
+│   │   └── utils/                  # Helpers, Loggers
+│   ├── data/                       # CSV datasets
+│   ├── storage/                    # Saved models & plots
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   │   ├── api/                    # Axios API calls
+│   │   ├── components/             # Reusable UI (Buttons, Charts)
+│   │   ├── pages/                  # Main Application Views
+│   │   ├── hooks/                  # Custom React hooks
+│   │   ├── context/                # Global state management
+│   │   └── utils/                  # Formatters, constants
+│   ├── package.json
+│   └── vite.config.js
+│
+├── database/
+│   └── schema.sql                  # Raw SQL scripts
+│
+├── docs/                           # Architecture, API docs
+│
+└── README.md
